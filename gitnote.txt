@@ -39,3 +39,7 @@ git push -u origin main
 
 
 ssh-keygen -t rsa -b 4096 -C "neilssibug@gmail.com"
+
+
+================================================
+git remote -v
