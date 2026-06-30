@@ -11,6 +11,8 @@ Review & merge
 
 git clone https://github.com/username/repo.git
 
+git clone https://github.com/neilssibug/phase2_project.git
+
 ================================================
 
 mkdir myproject
